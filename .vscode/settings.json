@@ -1,0 +1,38 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "cbs_core_banking",
+            "group": "Development",
+            "database": "cbs_core_banking",
+            "username": "root",
+            "connectionTimeout": 5,
+            "password": ""
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "username": "root",
+            "database": "CBS_core_banking",
+            "group": "Development",
+            "name": "CBS_core_banking",
+            "connectionTimeout": 5,
+            "askForPassword": true
+        }
+    ]
+}
